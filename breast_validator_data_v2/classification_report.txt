@@ -1,0 +1,8 @@
+               precision    recall  f1-score   support
+
+    mammogram       1.00      1.00      1.00      1536
+non_mammogram       1.00      1.00      1.00       876
+
+     accuracy                           1.00      2412
+    macro avg       1.00      1.00      1.00      2412
+ weighted avg       1.00      1.00      1.00      2412

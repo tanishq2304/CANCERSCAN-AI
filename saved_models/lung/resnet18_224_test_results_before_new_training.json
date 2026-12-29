@@ -1,0 +1,61 @@
+{
+  "model": "ResNet18",
+  "device": "cuda",
+  "classes": [
+    "Cancer",
+    "NORMAL"
+  ],
+  "positive_class_for_cancer_metrics": "Cancer",
+  "image_size": 224,
+  "test_images": 876,
+  "best_epoch": 5,
+  "accuracy": 0.9771689497716894,
+  "cancer_precision": 0.9798136645962733,
+  "cancer_recall_sensitivity": 0.9890282131661442,
+  "cancer_f1_score": 0.984399375975039,
+  "specificity_normal_recall": 0.9453781512605042,
+  "roc_auc_cancer": 0.9969442322383499,
+  "confusion_matrix_class_order": [
+    "Cancer",
+    "NORMAL"
+  ],
+  "confusion_matrix": [
+    [
+      631,
+      7
+    ],
+    [
+      13,
+      225
+    ]
+  ],
+  "classification_report": {
+    "Cancer": {
+      "precision": 0.9798136645962733,
+      "recall": 0.9890282131661442,
+      "f1-score": 0.984399375975039,
+      "support": 638.0
+    },
+    "NORMAL": {
+      "precision": 0.9698275862068966,
+      "recall": 0.9453781512605042,
+      "f1-score": 0.9574468085106383,
+      "support": 238.0
+    },
+    "accuracy": 0.9771689497716894,
+    "macro avg": {
+      "precision": 0.974820625401585,
+      "recall": 0.9672031822133242,
+      "f1-score": 0.9709230922428387,
+      "support": 876.0
+    },
+    "weighted avg": {
+      "precision": 0.977100551974502,
+      "recall": 0.9771689497716894,
+      "f1-score": 0.9770766464584552,
+      "support": 876.0
+    }
+  },
+  "elapsed_seconds": 537.15,
+  "note": "Research prototype only; not for clinical diagnosis."
+}

@@ -1,0 +1,122 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+.env.*
+!.env.example
+credentials.json
+secrets.json
+
+
+# Model weights
+*.pth
+*.pt
+*.ckpt
+*.onnx
+
+# Generated files
+.ipynb_checkpoints/
+*.log
+.DS_Store
+Thumbs.db
+
+# Large generated mammogram previews
+/mammo_text_detection/previews/
+
+# Keras model binaries
+*.keras
+
+# Python virtual environments
+.venv*/
+
+
+# Python environments
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Datasets and temporary files
+datasets/
+data/raw/
+data/processed/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Secrets and local configuration
+.env
+.env.*
+
+# Temporary outputs
+wandb/
+runs/
+*.log
+
+# Local environments and datasets
+.venv*/
+venv/
+env/
+breast_validator_data/
+breast_validator_data_v2/dataset/
+xray_input/
+datasets/
+data/raw/
+data/processed/
+
+# Local outputs and databases
+outputs/
+*.db
+
+# Local configuration and secrets
+*.toml
+.env
+.env.*
+
+# Backups and temporary files
+*backup*
+*.bak*
+requirements-paste.txt
+breast_python_files.txt
+
+# Training datasets
+lung_xray*/
+breast_validator_web_negatives/
+*.dcm
+*.dicom
+
+# Local files
+.vscode/
+.idea/
+*.sqlite*
+*.db*
+*.zip
+*.rar
+*.7z
+streamlit_import_log.txt
+project_structure*.txt
+
+# Required application configuration
+!config.toml
+!.streamlit/config.toml
+
+# Required trained models
+!saved_models/breast_resnet50_ivaf_stage3_improved_best.pth
+!saved_models/breast_densenet121_multiview_512_best.pth
+!saved_models/breast_roi_lesion_classifier_best.pth
+!saved_models/breast_localization/breast_unet_roi_best.pth
+!saved_models/lung/resnet18_224_best.pth
+!saved_models/lung/resnet18_224_baseline_best.pth
+!saved_models/lung/chest_xray_validator.pth
+!breast_validator_data_v2/models/mammogram_validator_resnet18.pth
+
+
+# Generated preprocessing and review files
+lung_preprocessing_review/
+xray_text_review/
+xray_text_review_v2/
+

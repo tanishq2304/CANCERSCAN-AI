@@ -1,0 +1,8 @@
+# Save this file as .streamlit/config.toml next to app.py
+[theme]
+base = "light"
+primaryColor = "#7c3aed"
+backgroundColor = "#efe7ff"
+secondaryBackgroundColor = "#f7f1ff"
+textColor = "#2a1b4d"
+font = "sans serif"

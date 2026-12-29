@@ -1,0 +1,49 @@
+{
+  "class_names": [
+    "mammogram",
+    "non_mammogram"
+  ],
+  "positive_class": "non_mammogram",
+  "best_epoch": 13,
+  "accept_threshold": 0.4400000000000002,
+  "test_accuracy": 0.9987562189054726,
+  "test_balanced_accuracy": 0.9985329266552512,
+  "test_roc_auc": 0.9999710152682648,
+  "confusion_matrix": [
+    [
+      1535,
+      1
+    ],
+    [
+      2,
+      874
+    ]
+  ],
+  "classification_report": {
+    "mammogram": {
+      "precision": 0.9986987638256344,
+      "recall": 0.9993489583333334,
+      "f1-score": 0.9990237552879921,
+      "support": 1536.0
+    },
+    "non_mammogram": {
+      "precision": 0.9988571428571429,
+      "recall": 0.997716894977169,
+      "f1-score": 0.9982866933181039,
+      "support": 876.0
+    },
+    "accuracy": 0.9987562189054726,
+    "macro avg": {
+      "precision": 0.9987779533413886,
+      "recall": 0.9985329266552512,
+      "f1-score": 0.998655224303048,
+      "support": 2412.0
+    },
+    "weighted avg": {
+      "precision": 0.9987562845684211,
+      "recall": 0.9987562189054726,
+      "f1-score": 0.9987560661148486,
+      "support": 2412.0
+    }
+  }
+}
